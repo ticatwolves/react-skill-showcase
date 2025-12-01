@@ -1,0 +1,24 @@
+{
+  "name": "react-skill-showcase",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:shell": "npm run dev -w apps/main-shell",
+    "dev:main": "npm run dev -w apps/main",
+    "dev:sudoku": "npm run dev -w apps/sudoku",
+    "dev:all": "npm run dev --workspaces",
+    "build:all": "npm run build --workspaces"
+  },
+  "workspaces": [
+    "apps/*",
+    "shared"
+  ],
+  "dependencies": {
+       "shared": "workspace:*"
+     },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.19.0"
+}
